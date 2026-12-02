@@ -5,6 +5,7 @@ import utb.fai.API.HumiditySensor;
 import utb.fai.API.IrrigationSystem;
 
 import java.nio.charset.StandardCharsets;
+import java.util.concurrent.*;
 
 /**
  * Trida MQTT klienta pro mereni vhlkosti pudy a rizeni zavlazovaciho systemu. 
@@ -23,6 +24,9 @@ public class SoilMoistureMQTTClient {
     private static final String BROKER = "tcp://localhost:1883";
     private static final String IN_TOPIC = "topic/device1/in";
     private static final String OUT_TOPIC = "topic/device1/out";
+
+    private ScheduledExecutorService scheduler;
+    private ScheduledFuture<?> irrigationTimer;
 
     /**
      * Vytvori instacni tridy MQTT klienta pro mereni vhlkosti pudy a rizeni
@@ -59,7 +63,32 @@ public class SoilMoistureMQTTClient {
 
                     if (command.equals("get-humidity")) {
                         sendHumidity();
+                    } else if (command.equals("get-status")) {
+                        if (irrigationSystem.isActive()) {
+                            publish("status;irrigation_on");
+                        } else {
+                            publish("status;irrigation_off");
+                        }
+                    } else if (command.equals("start-irrigation")) {
+                        if (!irrigationSystem.isActive()) {
+                            irrigationSystem.activate();
+                        }
+
+                        scheduleIrrigationStop();
+                        publish("status;irrigation_on");
+                    } else if (command.equals("stop-irrigation")) {
+                        if (irrigationSystem.isActive()) {
+                            irrigationSystem.deactivate();
+                        }
+
+                        if (irrigationTimer != null) {
+                            irrigationTimer.cancel(false);
+                            irrigationTimer = null;
+                        }
+
+                        publish("status;irrigation_off");
                     }
+                    
                 }
 
                 @Override
@@ -72,6 +101,10 @@ public class SoilMoistureMQTTClient {
             client.subscribe(IN_TOPIC);
 
             sendHumidity();
+
+            scheduler = Executors.newSingleThreadScheduledExecutor();
+
+            scheduler.scheduleAtFixedRate(this::sendHumidity, 10, 10, TimeUnit.SECONDS);
 
         } catch (MqttException e) {
             e.printStackTrace();
@@ -105,6 +138,20 @@ public class SoilMoistureMQTTClient {
         } catch (RuntimeException e) {
             e.printStackTrace();
         }
+    }
+
+    private void scheduleIrrigationStop() {
+        if (irrigationTimer != null) {
+            irrigationTimer.cancel(false);
+        }
+
+        irrigationTimer = scheduler.schedule(() -> {
+            if (irrigationSystem.isActive()) {
+                irrigationSystem.deactivate();
+            }
+
+            publish("status;irrigation_off");
+        }, 30, TimeUnit.SECONDS);
     }
 
 }
