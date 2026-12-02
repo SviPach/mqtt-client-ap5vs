@@ -1,0 +1,496 @@
+[09:36:57][PluginLoader][WARNING] Plugins directory not found.
+[09:36:57][ProcessManager][WARNING] Failed to read PIDs: pid-list.txt (Systém nemůže nalézt uvedený soubor)
+[09:36:57][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/mqtt-client-config/-/raw/main/test-config-8.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[09:36:57][NATTCore][INFO] Working directory path: C:\Users\s_balema.UTB\Documents\mqtt-client
+[09:36:57][NATTCore][INFO] Start loading of the configuration file ...
+[09:36:58][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/mqtt-client-config/-/raw/main/test-config-8.yaml?ref_type=heads)
+[09:36:58][NATTCore][INFO] Configuration loading done
+[09:36:58][NATTCore][INFO] Start building test structure according to the configuration ...
+[09:36:58][NATTCore][INFO] Test structure ...
+[09:36:59][NATTCore][INFO] Test structure building done
+[09:36:59][NATTCore][INFO] Start test executing ...
+[09:36:59][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[09:36:59][NATTCore][INFO] Starts execution on the root keyword  ...
+[09:36:59][NATTContext][INFO] Data has been stored in to the variable 'in-topic'. Data value: topic/device1/in
+[09:36:59][MessageBuffer][INFO] Message buffer created for module with name: broker-1
+[09:37:00][MQTTBroker][INFO] (broker-1) MQTT broker is running on port: 1883
+[09:37:00][WaitKw][INFO] Waiting: 800 ms
+[09:37:00][MessageBuffer][INFO] Message buffer created for module with name: client-1
+[09:37:01][MQTTClientTester][INFO] (client-1) MQTT Client module is running.
+[09:37:01][WaitKw][INFO] Waiting: 800 ms
+[09:37:02][TestSuiteKw][INFO] Test case 'Test automaticky odesílaných zpráv' starts executing now
+[09:37:02][MessageBuffer][INFO] Message buffer created for module with name: default
+[09:37:02][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[09:37:03][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar 2493434934 0.1 0.1
+[09:37:03][ProcessManager][INFO] New PID (6568) added to file
+[09:37:07][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:37:07][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 11000 ms
+[09:37:18][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:37:18][TestSuiteKw][ERROR] Test suite 'Testování přijímání zpráv vlhkosti půdy' - Test case 'Test automaticky odesílaných zpráv' failed
+[09:37:18][MessageBuffer][INFO] Message buffer cleared
+[09:37:18][ExternalProgramRunner][INFO] (default) Termiting external application
+[09:37:18][ProcessManager][INFO] PID (6568) removed from file
+[09:37:18][ProcessManager][INFO] PID (6568) removed from file
+[09:37:18][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[09:37:18][ExternalProgramRunner][WARNING] (default) Error message from external application: Temperature = 21,666973
+ Current Moisture Level = 20,000000 %
+Updated moisture level: 19.99885, Delta time: 0.009s
+Simulation running...
+Updated moisture level: 19.966904, Delta time: 0.25s
+Updated moisture level: 19.934958, Delta time: 0.25s
+Updated moisture level: 19.903011, Delta time: 0.25s
+Updated moisture level: 19.871193, Delta time: 0.249s
+Updated moisture level: 19.839247, Delta time: 0.25s
+Updated moisture level: 19.8073, Delta time: 0.25s
+Updated moisture level: 19.775354, Delta time: 0.25s
+Updated moisture level: 19.74328, Delta time: 0.251s
+Updated moisture level: 19.711462, Delta time: 0.249s
+Updated moisture level: 19.679388, Delta time: 0.251s
+Updated moisture level: 19.64757, Delta time: 0.249s
+Updated moisture level: 19.615496, Delta time: 0.251s
+Updated moisture level: 19.583677, Delta time: 0.249s
+Updated moisture level: 19.551603, Delta time: 0.251s
+Updated moisture level: 19.519785, Delta time: 0.249s
+Updated moisture level: 19.487839, Delta time: 0.25s
+Updated moisture level: 19.455765, Delta time: 0.251s
+Updated moisture level: 19.42369, Delta time: 0.251s
+Updated moisture level: 19.391872, Delta time: 0.249s
+Updated moisture level: 19.359926, Delta time: 0.25s
+Updated moisture level: 19.32798, Delta time: 0.25s
+Updated moisture level: 19.296034, Delta time: 0.25s
+Updated moisture level: 19.264088, Delta time: 0.25s
+Updated moisture level: 19.232141, Delta time: 0.25s
+Updated moisture level: 19.200195, Delta time: 0.25s
+Updated moisture level: 19.16825, Delta time: 0.25s
+Updated moisture level: 19.136303, Delta time: 0.25s
+Updated moisture level: 19.104357, Delta time: 0.25s
+Updated moisture level: 19.07241, Delta time: 0.25s
+Updated moisture level: 19.040464, Delta time: 0.25s
+Updated moisture level: 19.008518, Delta time: 0.25s
+Updated moisture level: 18.976572, Delta time: 0.25s
+Updated moisture level: 18.944754, Delta time: 0.249s
+Updated moisture level: 18.91268, Delta time: 0.251s
+Updated moisture level: 18.880606, Delta time: 0.251s
+Updated moisture level: 18.848787, Delta time: 0.249s
+Updated moisture level: 18.816841, Delta time: 0.25s
+Updated moisture level: 18.784767, Delta time: 0.251s
+Updated moisture level: 18.752949, Delta time: 0.249s
+Updated moisture level: 18.721003, Delta time: 0.25s
+Updated moisture level: 18.689056, Delta time: 0.25s
+Updated moisture level: 18.65711, Delta time: 0.25s
+Updated moisture level: 18.625164, Delta time: 0.25s
+Updated moisture level: 18.593218, Delta time: 0.25s
+Updated moisture level: 18.561144, Delta time: 0.251s
+Updated moisture level: 18.529198, Delta time: 0.25s
+Updated moisture level: 18.497252, Delta time: 0.25s
+Updated moisture level: 18.465433, Delta time: 0.249s
+Updated moisture level: 18.433487, Delta time: 0.25s
+Updated moisture level: 18.401413, Delta time: 0.251s
+Updated moisture level: 18.369595, Delta time: 0.249s
+Updated moisture level: 18.337648, Delta time: 0.25s
+Updated moisture level: 18.305574, Delta time: 0.251s
+Updated moisture level: 18.273756, Delta time: 0.249s
+Updated moisture level: 18.24181, Delta time: 0.25s
+Updated moisture level: 18.209736, Delta time: 0.251s
+Updated moisture level: 18.177917, Delta time: 0.249s
+Updated moisture level: 18.145844, Delta time: 0.251s
+
+[09:37:19][TestSuiteKw][INFO] Test case 'Test vyžádání odesílání zprávy' starts executing now
+[09:37:19][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[09:37:20][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar 2493434934 0.1 0.1
+[09:37:20][ProcessManager][INFO] New PID (12016) added to file
+[09:37:24][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:37:24][MQTTClientTester][INFO] (client-1) Message send on topic [topic/device1/in] with content: get-humidity
+[09:37:24][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[09:37:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Received command: get-humidity'
+[09:37:29][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:37:29][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 0
+[09:37:29][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Expected value '2,000000' must be same as the value of the variable '0')
+[09:37:29][TestSuiteKw][ERROR] Test suite 'Testování přijímání zpráv vlhkosti půdy' - Test case 'Test vyžádání odesílání zprávy' failed
+[09:37:29][MessageBuffer][INFO] Message buffer cleared
+[09:37:29][ExternalProgramRunner][INFO] (default) Termiting external application
+[09:37:29][ProcessManager][INFO] PID (12016) removed from file
+[09:37:29][ProcessManager][INFO] PID (12016) removed from file
+[09:37:29][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[09:37:29][ExternalProgramRunner][WARNING] (default) Error message from external application: Temperature = 21,666973
+ Current Moisture Level = 20,000000 %
+Simulation running...
+Updated moisture level: 19.991438, Delta time: 0.067s
+Updated moisture level: 19.961664, Delta time: 0.233s
+Updated moisture level: 19.929718, Delta time: 0.25s
+Updated moisture level: 19.897644, Delta time: 0.251s
+Updated moisture level: 19.865698, Delta time: 0.25s
+Updated moisture level: 19.833624, Delta time: 0.251s
+Updated moisture level: 19.801678, Delta time: 0.25s
+Updated moisture level: 19.76986, Delta time: 0.249s
+Updated moisture level: 19.73804, Delta time: 0.249s
+Updated moisture level: 19.706095, Delta time: 0.25s
+Updated moisture level: 19.67402, Delta time: 0.251s
+Updated moisture level: 19.641947, Delta time: 0.251s
+Updated moisture level: 19.610128, Delta time: 0.249s
+Updated moisture level: 19.578182, Delta time: 0.25s
+Updated moisture level: 19.546236, Delta time: 0.25s
+Updated moisture level: 19.514162, Delta time: 0.251s
+Updated moisture level: 19.482344, Delta time: 0.249s
+Updated moisture level: 19.45027, Delta time: 0.251s
+Updated moisture level: 19.418324, Delta time: 0.25s
+Updated moisture level: 19.386633, Delta time: 0.248s
+Updated moisture level: 19.354559, Delta time: 0.251s
+Updated moisture level: 19.322613, Delta time: 0.25s
+Updated moisture level: 19.290667, Delta time: 0.25s
+Updated moisture level: 19.25872, Delta time: 0.25s
+Updated moisture level: 19.226774, Delta time: 0.25s
+Updated moisture level: 19.1947, Delta time: 0.251s
+Updated moisture level: 19.162882, Delta time: 0.249s
+Updated moisture level: 19.130936, Delta time: 0.25s
+Updated moisture level: 19.09899, Delta time: 0.25s
+Updated moisture level: 19.067043, Delta time: 0.25s
+Updated moisture level: 19.035097, Delta time: 0.25s
+Updated moisture level: 19.00315, Delta time: 0.25s
+Updated moisture level: 18.971205, Delta time: 0.25s
+Updated moisture level: 18.939259, Delta time: 0.25s
+
+[09:37:30][MessageBuffer][INFO] Message buffer cleared
+[09:37:30][TestSuiteKw][INFO] Test case 'Test získaní stavu zavlažování' starts executing now
+[09:37:30][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar 2493434934 0.1 0.1
+[09:37:30][ProcessManager][INFO] New PID (13204) added to file
+[09:37:30][WaitKw][INFO] Waiting: 1000 ms
+[09:37:31][MQTTClientTester][INFO] (client-1) Message send on topic [topic/device1/in] with content: get-status
+[09:37:31][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[09:37:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Received command: get-status'
+[09:37:36][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:37:36][AssertEqualsKw][WARNING] Assertion failed. Variable 'client-1-action-msg' not found!
+[09:37:36][TestSuiteKw][ERROR] Test suite 'Testování řízení závlahy' - Test case 'Test získaní stavu zavlažování' failed
+[09:37:36][MessageBuffer][INFO] Message buffer cleared
+[09:37:36][ExternalProgramRunner][INFO] (default) Termiting external application
+[09:37:36][ProcessManager][INFO] PID (13204) removed from file
+[09:37:36][ProcessManager][INFO] PID (13204) removed from file
+[09:37:36][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[09:37:36][ExternalProgramRunner][WARNING] (default) Error message from external application: Temperature = 21,666973
+ Current Moisture Level = 20,000000 %
+Updated moisture level: 19.997955, Delta time: 0.016s
+Simulation running...
+Updated moisture level: 19.966137, Delta time: 0.249s
+Updated moisture level: 19.934063, Delta time: 0.251s
+Updated moisture level: 19.902245, Delta time: 0.249s
+Updated moisture level: 19.870298, Delta time: 0.25s
+Updated moisture level: 19.838352, Delta time: 0.25s
+Updated moisture level: 19.806406, Delta time: 0.25s
+Updated moisture level: 19.77446, Delta time: 0.25s
+Updated moisture level: 19.742386, Delta time: 0.251s
+Updated moisture level: 19.710567, Delta time: 0.249s
+Updated moisture level: 19.678493, Delta time: 0.251s
+Updated moisture level: 19.646675, Delta time: 0.249s
+Updated moisture level: 19.614729, Delta time: 0.25s
+Updated moisture level: 19.582655, Delta time: 0.251s
+Updated moisture level: 19.550837, Delta time: 0.249s
+Updated moisture level: 19.51889, Delta time: 0.25s
+Updated moisture level: 19.486944, Delta time: 0.25s
+Updated moisture level: 19.45487, Delta time: 0.251s
+Updated moisture level: 19.423052, Delta time: 0.249s
+Updated moisture level: 19.390978, Delta time: 0.251s
+Updated moisture level: 19.35916, Delta time: 0.249s
+Updated moisture level: 19.327213, Delta time: 0.25s
+Updated moisture level: 19.295267, Delta time: 0.25s
+Updated moisture level: 19.261662, Delta time: 0.263s
+Updated moisture level: 19.231249, Delta time: 0.238s
+
+[09:37:37][TestSuiteKw][INFO] Test case 'Test řízení zavlažování' starts executing now
+[09:37:37][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar 2493434934 0.1 0.1
+[09:37:37][ProcessManager][INFO] New PID (13432) added to file
+[09:37:37][WaitKw][INFO] Waiting: 1000 ms
+[09:37:38][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[09:37:38][MQTTClientTester][INFO] (client-1) Message send on topic [topic/device1/in] with content: start-irrigation
+[09:37:38][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Received command: start-irrigation'
+[09:37:43][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:37:43][AssertEqualsKw][WARNING] Assertion failed. Variable 'client-1-action-msg' not found!
+[09:37:43][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[09:37:43][MQTTClientTester][INFO] (client-1) Message send on topic [topic/device1/in] with content: stop-irrigation
+[09:37:43][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Received command: stop-irrigation'
+[09:37:48][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:37:48][AssertEqualsKw][WARNING] Assertion failed. Variable 'client-1-action-msg' not found!
+[09:37:48][TestSuiteKw][ERROR] Test suite 'Testování řízení závlahy' - Test case 'Test řízení zavlažování' failed
+[09:37:48][MessageBuffer][INFO] Message buffer cleared
+[09:37:48][ExternalProgramRunner][INFO] (default) Termiting external application
+[09:37:48][ProcessManager][INFO] PID (13432) removed from file
+[09:37:48][ProcessManager][INFO] PID (13432) removed from file
+[09:37:48][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[09:37:48][ExternalProgramRunner][WARNING] (default) Error message from external application: Temperature = 21,666973
+ Current Moisture Level = 20,000000 %
+Updated moisture level: 19.998466, Delta time: 0.012s
+Simulation running...
+Updated moisture level: 19.966393, Delta time: 0.251s
+Updated moisture level: 19.934446, Delta time: 0.25s
+Updated moisture level: 19.9025, Delta time: 0.25s
+Updated moisture level: 19.870554, Delta time: 0.25s
+Updated moisture level: 19.838736, Delta time: 0.249s
+Updated moisture level: 19.806917, Delta time: 0.249s
+Updated moisture level: 19.774843, Delta time: 0.251s
+Updated moisture level: 19.743025, Delta time: 0.249s
+Updated moisture level: 19.711079, Delta time: 0.25s
+Updated moisture level: 19.678877, Delta time: 0.252s
+Updated moisture level: 19.647058, Delta time: 0.249s
+Updated moisture level: 19.615112, Delta time: 0.25s
+Updated moisture level: 19.583166, Delta time: 0.25s
+Updated moisture level: 19.55122, Delta time: 0.25s
+Updated moisture level: 19.519274, Delta time: 0.25s
+Updated moisture level: 19.487328, Delta time: 0.25s
+Updated moisture level: 19.455381, Delta time: 0.25s
+Updated moisture level: 19.423435, Delta time: 0.25s
+Updated moisture level: 19.391361, Delta time: 0.251s
+Updated moisture level: 19.359543, Delta time: 0.249s
+Updated moisture level: 19.327469, Delta time: 0.251s
+Updated moisture level: 19.29514, Delta time: 0.253s
+Updated moisture level: 19.263704, Delta time: 0.246s
+Updated moisture level: 19.231758, Delta time: 0.25s
+Updated moisture level: 19.199684, Delta time: 0.251s
+Updated moisture level: 19.167738, Delta time: 0.25s
+Updated moisture level: 19.13592, Delta time: 0.249s
+Updated moisture level: 19.103973, Delta time: 0.25s
+Updated moisture level: 19.072027, Delta time: 0.25s
+Updated moisture level: 19.040209, Delta time: 0.249s
+Updated moisture level: 19.008135, Delta time: 0.251s
+Updated moisture level: 18.976189, Delta time: 0.25s
+Updated moisture level: 18.944242, Delta time: 0.25s
+Updated moisture level: 18.912169, Delta time: 0.251s
+Updated moisture level: 18.88035, Delta time: 0.249s
+Updated moisture level: 18.848404, Delta time: 0.25s
+Updated moisture level: 18.816458, Delta time: 0.25s
+Updated moisture level: 18.784512, Delta time: 0.25s
+Updated moisture level: 18.752565, Delta time: 0.25s
+Updated moisture level: 18.720491, Delta time: 0.251s
+Updated moisture level: 18.688673, Delta time: 0.249s
+Updated moisture level: 18.656727, Delta time: 0.25s
+Updated moisture level: 18.62478, Delta time: 0.25s
+Updated moisture level: 18.592834, Delta time: 0.25s
+
+[09:37:49][TestSuiteKw][INFO] Test case 'Test automatického zastavení zavlažování' starts executing now
+[09:37:49][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar 2493434934 0.1 0.1
+[09:37:49][ProcessManager][INFO] New PID (1520) added to file
+[09:37:49][WaitKw][INFO] Waiting: 1000 ms
+[09:37:50][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[09:37:50][MQTTClientTester][INFO] (client-1) Message send on topic [topic/device1/in] with content: start-irrigation
+[09:37:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Received command: start-irrigation'
+[09:37:55][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:37:55][AssertEqualsKw][WARNING] Assertion failed. Variable 'client-1-action-msg' not found!
+[09:37:55][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 34000 ms
+[09:38:29][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:38:29][AssertEqualsKw][WARNING] Assertion failed. Variable 'client-1-action-msg' not found!
+[09:38:29][TestSuiteKw][ERROR] Test suite 'Testování řízení závlahy' - Test case 'Test automatického zastavení zavlažování' failed
+[09:38:29][MessageBuffer][INFO] Message buffer cleared
+[09:38:29][ExternalProgramRunner][INFO] (default) Termiting external application
+[09:38:29][ProcessManager][INFO] PID (1520) removed from file
+[09:38:29][ProcessManager][INFO] PID (1520) removed from file
+[09:38:29][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[09:38:29][ExternalProgramRunner][WARNING] (default) Error message from external application: Temperature = 21,666973
+ Current Moisture Level = 20,000000 %
+Updated moisture level: 19.998339, Delta time: 0.013s
+Simulation running...
+Updated moisture level: 19.96652, Delta time: 0.249s
+Updated moisture level: 19.934446, Delta time: 0.251s
+Updated moisture level: 19.902628, Delta time: 0.249s
+Updated moisture level: 19.87081, Delta time: 0.249s
+Updated moisture level: 19.838736, Delta time: 0.251s
+Updated moisture level: 19.80679, Delta time: 0.25s
+Updated moisture level: 19.774971, Delta time: 0.249s
+Updated moisture level: 19.742897, Delta time: 0.251s
+Updated moisture level: 19.71095, Delta time: 0.25s
+Updated moisture level: 19.679005, Delta time: 0.25s
+Updated moisture level: 19.647058, Delta time: 0.25s
+Updated moisture level: 19.615112, Delta time: 0.25s
+Updated moisture level: 19.583166, Delta time: 0.25s
+Updated moisture level: 19.55122, Delta time: 0.25s
+Updated moisture level: 19.519274, Delta time: 0.25s
+Updated moisture level: 19.487328, Delta time: 0.25s
+Updated moisture level: 19.455254, Delta time: 0.251s
+Updated moisture level: 19.423435, Delta time: 0.249s
+Updated moisture level: 19.391489, Delta time: 0.25s
+Updated moisture level: 19.359543, Delta time: 0.25s
+Updated moisture level: 19.327597, Delta time: 0.25s
+Updated moisture level: 19.295523, Delta time: 0.251s
+Updated moisture level: 19.263704, Delta time: 0.249s
+Updated moisture level: 19.23163, Delta time: 0.251s
+Updated moisture level: 19.199684, Delta time: 0.25s
+Updated moisture level: 19.167866, Delta time: 0.249s
+Updated moisture level: 19.13592, Delta time: 0.25s
+Updated moisture level: 19.103973, Delta time: 0.25s
+Updated moisture level: 19.072027, Delta time: 0.25s
+Updated moisture level: 19.039953, Delta time: 0.251s
+Updated moisture level: 19.008135, Delta time: 0.249s
+Updated moisture level: 18.976189, Delta time: 0.25s
+Updated moisture level: 18.944115, Delta time: 0.251s
+Updated moisture level: 18.910637, Delta time: 0.262s
+Updated moisture level: 18.880352, Delta time: 0.237s
+Updated moisture level: 18.848406, Delta time: 0.25s
+Updated moisture level: 18.81646, Delta time: 0.25s
+Updated moisture level: 18.784513, Delta time: 0.25s
+Updated moisture level: 18.752567, Delta time: 0.25s
+Updated moisture level: 18.720493, Delta time: 0.251s
+Updated moisture level: 18.688675, Delta time: 0.249s
+Updated moisture level: 18.6566, Delta time: 0.251s
+Updated moisture level: 18.624783, Delta time: 0.249s
+Updated moisture level: 18.592709, Delta time: 0.251s
+Updated moisture level: 18.560635, Delta time: 0.251s
+Updated moisture level: 18.528944, Delta time: 0.248s
+Updated moisture level: 18.49687, Delta time: 0.251s
+Updated moisture level: 18.465052, Delta time: 0.249s
+Updated moisture level: 18.43285, Delta time: 0.252s
+Updated moisture level: 18.40116, Delta time: 0.248s
+Updated moisture level: 18.369085, Delta time: 0.251s
+Updated moisture level: 18.337267, Delta time: 0.249s
+Updated moisture level: 18.30532, Delta time: 0.25s
+Updated moisture level: 18.273375, Delta time: 0.25s
+Updated moisture level: 18.2413, Delta time: 0.251s
+Updated moisture level: 18.209482, Delta time: 0.249s
+Updated moisture level: 18.177536, Delta time: 0.25s
+Updated moisture level: 18.145462, Delta time: 0.251s
+Updated moisture level: 18.113644, Delta time: 0.249s
+Updated moisture level: 18.08157, Delta time: 0.251s
+Updated moisture level: 18.049623, Delta time: 0.25s
+Updated moisture level: 18.01755, Delta time: 0.251s
+Updated moisture level: 17.985731, Delta time: 0.249s
+Updated moisture level: 17.953785, Delta time: 0.25s
+Updated moisture level: 17.921839, Delta time: 0.25s
+Updated moisture level: 17.89002, Delta time: 0.249s
+Updated moisture level: 17.857946, Delta time: 0.251s
+Updated moisture level: 17.826128, Delta time: 0.249s
+Updated moisture level: 17.794182, Delta time: 0.25s
+Updated moisture level: 17.762108, Delta time: 0.251s
+Updated moisture level: 17.730034, Delta time: 0.251s
+Updated moisture level: 17.698215, Delta time: 0.249s
+Updated moisture level: 17.666142, Delta time: 0.251s
+
+[09:38:30][MessageBuffer][INFO] Message buffer cleared
+[09:38:30][TestSuiteKw][INFO] Test case 'Test odeslání chybové hlášky čidla' starts executing now
+[09:38:30][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 10000 ms
+[09:38:32][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar 2493434934 0.98 0.98
+[09:38:32][ProcessManager][INFO] New PID (4044) added to file
+[09:38:40][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:38:40][AssertEqualsKw][WARNING] Assertion failed. Variable 'client-1-action-msg' not found!
+[09:38:40][TestSuiteKw][ERROR] Test suite 'Testování chybových zpráv' - Test case 'Test odeslání chybové hlášky čidla' failed
+[09:38:40][MessageBuffer][INFO] Message buffer cleared
+[09:38:40][ExternalProgramRunner][INFO] (default) Termiting external application
+[09:38:40][ProcessManager][INFO] PID (4044) removed from file
+[09:38:40][ProcessManager][INFO] PID (4044) removed from file
+[09:38:40][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[09:38:40][ExternalProgramRunner][WARNING] (default) Error message from external application: Temperature = 21,666973
+ Current Moisture Level = 20,000000 %
+Updated moisture level: 19.99885, Delta time: 0.009s
+Simulation running...
+Updated moisture level: 19.966776, Delta time: 0.251s
+Updated moisture level: 19.934702, Delta time: 0.251s
+Updated moisture level: 19.903011, Delta time: 0.248s
+Updated moisture level: 19.870937, Delta time: 0.251s
+Updated moisture level: 19.839119, Delta time: 0.249s
+Updated moisture level: 19.807173, Delta time: 0.25s
+Updated moisture level: 19.775227, Delta time: 0.25s
+Updated moisture level: 19.743153, Delta time: 0.251s
+Updated moisture level: 19.711334, Delta time: 0.249s
+Updated moisture level: 19.679388, Delta time: 0.25s
+Updated moisture level: 19.647314, Delta time: 0.251s
+Updated moisture level: 19.61524, Delta time: 0.251s
+Updated moisture level: 19.58355, Delta time: 0.248s
+Updated moisture level: 19.551603, Delta time: 0.25s
+Updated moisture level: 19.519402, Delta time: 0.252s
+Updated moisture level: 19.487583, Delta time: 0.249s
+Updated moisture level: 19.455637, Delta time: 0.25s
+Updated moisture level: 19.423819, Delta time: 0.249s
+Updated moisture level: 19.391745, Delta time: 0.251s
+Updated moisture level: 19.359798, Delta time: 0.25s
+Updated moisture level: 19.327852, Delta time: 0.25s
+Updated moisture level: 19.296034, Delta time: 0.249s
+Updated moisture level: 19.263832, Delta time: 0.252s
+Updated moisture level: 19.232014, Delta time: 0.249s
+Updated moisture level: 19.200195, Delta time: 0.249s
+Updated moisture level: 19.167994, Delta time: 0.252s
+Updated moisture level: 19.136047, Delta time: 0.25s
+Updated moisture level: 19.104229, Delta time: 0.249s
+Updated moisture level: 19.072283, Delta time: 0.25s
+Updated moisture level: 19.040337, Delta time: 0.25s
+Updated moisture level: 19.008263, Delta time: 0.251s
+Updated moisture level: 18.976444, Delta time: 0.249s
+Updated moisture level: 18.944498, Delta time: 0.25s
+Updated moisture level: 18.912552, Delta time: 0.25s
+
+[09:38:41][TestSuiteKw][INFO] Test case 'Test odeslání chybové hlášky zalažování' starts executing now
+[09:38:41][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar 2493434934 0.95 0.95
+[09:38:41][ProcessManager][INFO] New PID (2444) added to file
+[09:38:41][WaitKw][INFO] Waiting: 2000 ms
+[09:38:43][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 10000 ms
+[09:38:43][MQTTClientTester][INFO] (client-1) Message send on topic [topic/device1/in] with content: start-irrigation
+[09:38:44][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Received command: start-irrigation'
+[09:38:53][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[09:38:53][AssertEqualsKw][WARNING] Assertion failed. Variable 'client-1-action-msg' not found!
+[09:38:53][TestSuiteKw][ERROR] Test suite 'Testování chybových zpráv' - Test case 'Test odeslání chybové hlášky zalažování' failed
+[09:38:53][MessageBuffer][INFO] Message buffer cleared
+[09:38:53][ExternalProgramRunner][INFO] (default) Termiting external application
+[09:38:53][ProcessManager][INFO] PID (2444) removed from file
+[09:38:53][ProcessManager][INFO] PID (2444) removed from file
+[09:38:54][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[09:38:54][ExternalProgramRunner][WARNING] (default) Error message from external application: Temperature = 21,666973
+ Current Moisture Level = 20,000000 %
+Updated moisture level: 19.99885, Delta time: 0.009s
+Simulation running...
+Updated moisture level: 19.966776, Delta time: 0.251s
+Updated moisture level: 19.93483, Delta time: 0.25s
+Updated moisture level: 19.903011, Delta time: 0.249s
+Updated moisture level: 19.871065, Delta time: 0.25s
+Updated moisture level: 19.839119, Delta time: 0.25s
+Updated moisture level: 19.807045, Delta time: 0.251s
+Updated moisture level: 19.775227, Delta time: 0.249s
+Updated moisture level: 19.74328, Delta time: 0.25s
+Updated moisture level: 19.711206, Delta time: 0.251s
+Updated moisture level: 19.678877, Delta time: 0.253s
+Updated moisture level: 19.647442, Delta time: 0.246s
+Updated moisture level: 19.61524, Delta time: 0.252s
+Updated moisture level: 19.583422, Delta time: 0.249s
+Updated moisture level: 19.551603, Delta time: 0.249s
+Updated moisture level: 19.519657, Delta time: 0.25s
+Updated moisture level: 19.487583, Delta time: 0.251s
+Updated moisture level: 19.455637, Delta time: 0.25s
+Updated moisture level: 19.42369, Delta time: 0.25s
+Updated moisture level: 19.391745, Delta time: 0.25s
+Updated moisture level: 19.359926, Delta time: 0.249s
+Updated moisture level: 19.327724, Delta time: 0.252s
+Updated moisture level: 19.295906, Delta time: 0.249s
+Updated moisture level: 19.264088, Delta time: 0.249s
+Updated moisture level: 19.232014, Delta time: 0.251s
+Updated moisture level: 19.200195, Delta time: 0.249s
+Updated moisture level: 19.168121, Delta time: 0.251s
+Updated moisture level: 19.136047, Delta time: 0.251s
+Updated moisture level: 19.104357, Delta time: 0.248s
+Updated moisture level: 19.072283, Delta time: 0.251s
+Updated moisture level: 19.040337, Delta time: 0.25s
+Updated moisture level: 19.00839, Delta time: 0.25s
+Updated moisture level: 18.976444, Delta time: 0.25s
+Updated moisture level: 18.944498, Delta time: 0.25s
+Updated moisture level: 18.912552, Delta time: 0.25s
+Updated moisture level: 18.880606, Delta time: 0.25s
+Updated moisture level: 18.84866, Delta time: 0.25s
+Updated moisture level: 18.816713, Delta time: 0.25s
+Updated moisture level: 18.784895, Delta time: 0.249s
+Updated moisture level: 18.752821, Delta time: 0.251s
+Updated moisture level: 18.720875, Delta time: 0.25s
+Updated moisture level: 18.688929, Delta time: 0.25s
+Updated moisture level: 18.656982, Delta time: 0.25s
+Updated moisture level: 18.625036, Delta time: 0.25s
+Updated moisture level: 18.59309, Delta time: 0.25s
+Updated moisture level: 18.561144, Delta time: 0.25s
+Updated moisture level: 18.529198, Delta time: 0.25s
+Updated moisture level: 18.497252, Delta time: 0.25s
+Updated moisture level: 18.465305, Delta time: 0.25s
+
+[09:38:55][MessageBuffer][INFO] Message buffer cleared
+[09:38:55][MessageBuffer][INFO] Message buffer cleared
+[09:38:55][MQTTClientTester][WARNING] Connection to MQTT broker lost
+[09:38:57][MQTTBroker][INFO] (broker-1) MQTT broker [broker-1] terminated
+[09:38:57][MQTTClientTester][INFO] (client-1) MQTT client [client-1] terminated
+[09:38:57][NATTCore][INFO] Test executing finished
+[09:38:57][NATTCore][INFO] Start generating test report
+[09:38:57][TestReportGenerator][INFO] Report saved to file
+[09:38:57][NATTCore][WARNING] Failed test cases: "Test automaticky odesílaných zpráv", "Test vyžádání odesílání zprávy", "Test získaní stavu zavlažování", "Test řízení zavlažování", "Test automatického zastavení zavlažování", "Test odeslání chybové hlášky čidla", "Test odeslání chybové hlášky zalažování"
+[09:38:57][NATTCore][INFO] Final score: 0,000000
+[09:38:57][NATTCore][ERROR] Testing done. Leaving status: FAILED
