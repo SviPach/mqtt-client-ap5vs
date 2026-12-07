@@ -70,12 +70,27 @@ public class SoilMoistureMQTTClient {
                             publish("status;irrigation_off");
                         }
                     } else if (command.equals("start-irrigation")) {
-                        if (!irrigationSystem.isActive()) {
-                            irrigationSystem.activate();
-                        }
+                        try {
+                            if (irrigationSystem.hasFault()) {
+                                publish("fault;IRRIGATION_SYSTEM");
+                                return;
+                            }
 
-                        scheduleIrrigationStop();
-                        publish("status;irrigation_on");
+                            if (!irrigationSystem.isActive()) {
+                                irrigationSystem.activate();
+                            }
+
+                            if (!irrigationSystem.isActive()) {
+                                publish("fault;IRRIGATION_SYSTEM");
+                                return;
+                            }
+
+                            scheduleIrrigationStop();
+                            publish("status;irrigation_on");
+
+                        } catch (RuntimeException e) {
+                            publish("fault;IRRIGATION_SYSTEM");
+                        }
                     } else if (command.equals("stop-irrigation")) {
                         if (irrigationSystem.isActive()) {
                             irrigationSystem.deactivate();
@@ -98,11 +113,11 @@ public class SoilMoistureMQTTClient {
 
             client.connect(options);
 
+            scheduler = Executors.newSingleThreadScheduledExecutor();
+
             client.subscribe(IN_TOPIC);
 
             sendHumidity();
-
-            scheduler = Executors.newSingleThreadScheduledExecutor();
 
             scheduler.scheduleAtFixedRate(this::sendHumidity, 10, 10, TimeUnit.SECONDS);
 
